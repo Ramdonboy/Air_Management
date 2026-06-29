@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "295917817202",
+    "project_id": "air-management-system-72e5d",
+    "storage_bucket": "air-management-system-72e5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295917817202:android:a2e601a83b623694f0a1eb",
+        "android_client_info": {
+          "package_name": "com.air.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-6n3EMUqfthEShcIFWL9OUhg58IaESIw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295917817202:android:2f0e109948db9a9ef0a1eb",
+        "android_client_info": {
+          "package_name": "com.example.air_management_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-6n3EMUqfthEShcIFWL9OUhg58IaESIw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
